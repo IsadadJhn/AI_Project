@@ -1,0 +1,1 @@
+## last step : install model qwen3:4b
